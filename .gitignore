@@ -1,0 +1,12 @@
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Local vault data
+vault.json
+*.tmp
+
